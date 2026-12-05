@@ -41,4 +41,13 @@ If you want scheduled times, delays, terminals, gates and baggage belts filled i
 
 You need iOS 27 or later.
 
+## Flight data credits
+
+- [adsb.lol](https://www.adsb.lol): routes and live positions. adsb.lol data is made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+- [adsb.fi](https://adsb.fi): live positions when adsb.lol has none.
+- [adsbdb](https://www.adsbdb.com): routes for flight numbers. Route data by David Taylor and Jim Mason.
+- [AirLabs](https://airlabs.co): schedules, gates and baggage belts, only if you add your own key.
+
+Live positions come from volunteers' ADS-B receivers. Coverage has gaps, and positions can be late or missing. Don't use them for navigation or safety.
+
 *Runwera is an independent app. Airline names and codes belong to their owners and are used only to identify flights.*
