@@ -18,7 +18,6 @@ When you look up a flight or the app refreshes it, the app will send requests fr
 |---|---|---|
 | adsbdb (api.adsbdb.com) | The flight's callsign, for example BAW212 | To find the route for a flight number |
 | adsb.lol (api.adsb.lol) | The flight's callsign | To find the route, and the aircraft's live position |
-| airplanes.live (api.airplanes.live) | The callsign or aircraft address | To get the aircraft's live position |
 | adsb.fi (opendata.adsb.fi) | The callsign or aircraft address | To get the aircraft's live position |
 
 Around departure time, the app can also ask the position services which aircraft are near your departure airport, so it can find your flight before its callsign shows up. That request contains the airport's location. It does not contain your own location, and the app does not use your device's location.

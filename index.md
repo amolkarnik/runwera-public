@@ -26,7 +26,7 @@ Runwera puts your flight on your iPhone Lock Screen and in the Dynamic Island. Y
 
 ## Follow the flight in the air
 
-- While the flight is in the air, you can see its position, altitude, speed, heading and estimated arrival on a map. The app will get this from public ADS-B networks (airplanes.live, adsb.lol and adsb.fi) and move to the next one if a network doesn't answer.
+- While the flight is in the air, you can see its position, altitude, speed, heading and estimated arrival on a map. The app will get this from two public ADS-B networks (adsb.lol and adsb.fi) and move to the other one if a network doesn't answer.
 - Over the ocean or in Airplane Mode, the app will estimate the position along the route. The Live Activity will still change from boarding to in the air to landed on its own.
 
 ## Optional AirLabs key
