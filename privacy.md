@@ -18,7 +18,6 @@ When you look up a flight or the app refreshes it, the app will send requests fr
 |---|---|---|
 | adsbdb (api.adsbdb.com) | The flight's callsign, for example BAW212 | To find the route for a flight number |
 | adsb.lol (api.adsb.lol) | The flight's callsign | To find the route, and the aircraft's live position |
-| hexdb.io | The aircraft's ICAO address, a six-character code for the aircraft | To find the route |
 | airplanes.live (api.airplanes.live) | The callsign or aircraft address | To get the aircraft's live position |
 | adsb.fi (opendata.adsb.fi) | The callsign or aircraft address | To get the aircraft's live position |
 
