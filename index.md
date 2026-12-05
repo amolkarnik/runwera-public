@@ -26,12 +26,12 @@ Runwera puts your flight on your iPhone Lock Screen and in the Dynamic Island. Y
 
 ## Follow the flight in the air
 
-- While the flight is in the air, you can see its position, altitude, speed, heading and estimated arrival on a map. The app will get this from two public ADS-B networks (adsb.lol and adsb.fi) and move to the other one if a network doesn't answer.
+- While the flight is in the air, you can see its position, altitude, speed, heading and estimated arrival on a map. The app will get this from public ADS-B networks (adsb.lol by default, with adsb.fi as the fallback). You need no account, key or setup. The map shows a credit line such as "Positions: adsb.lol (ODbL)", and tapping it opens the flight data credits.
 - Over the ocean or in Airplane Mode, the app will estimate the position along the route. The Live Activity will still change from boarding to in the air to landed on its own.
 
 ## Optional AirLabs key
 
-If you want scheduled times, delays, terminals, gates and baggage belts filled in automatically, you can add your own free AirLabs API key in Settings. The key stays in your device's Keychain. Without a key, the app works the same way, and you enter those details yourself or import them.
+If you want scheduled times, delays, terminals, gates and baggage belts filled in automatically, you can add your own free AirLabs API key in Settings. AirLabs also gives backup live positions when the public networks aren't loading. The app will suggest AirLabs only in that case, or as a small hint when gate and delay data is missing, and you can turn the suggestion off in Settings. The key stays in your device's Keychain. Without a key, the app works the same way, and you enter those details yourself or import them.
 
 ## Your data
 
@@ -46,7 +46,7 @@ You need iOS 27 or later.
 - [adsb.lol](https://www.adsb.lol): routes and live positions. adsb.lol data is made available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
 - [adsb.fi](https://adsb.fi): live positions when adsb.lol has none.
 - [adsbdb](https://www.adsbdb.com): routes for flight numbers. Route data by David Taylor and Jim Mason.
-- [AirLabs](https://airlabs.co): schedules, gates and baggage belts, only if you add your own key.
+- [AirLabs](https://airlabs.co): schedules, gates, baggage belts and backup positions, only if you add your own key.
 
 Live positions come from volunteers' ADS-B receivers. Coverage has gaps, and positions can be late or missing. Don't use them for navigation or safety.
 

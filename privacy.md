@@ -26,7 +26,7 @@ These services are run by other people and have their own privacy policies. Like
 
 ## 2. AirLabs (optional)
 
-If you add your own AirLabs API key in **Settings > AirLabs schedule and gate lookup**, the app will also send the flight number and your key to AirLabs (airlabs.co) to get scheduled times, delays, terminals, gates and baggage belts. AirLabs has its own privacy policy and terms. If you don't add a key, the app will not contact AirLabs.
+If you add your own AirLabs API key in **Settings > AirLabs schedule and gate lookup**, the app will also send the flight number and your key to AirLabs (airlabs.co) to get scheduled times, delays, terminals, gates and baggage belts. If the public networks aren't loading a live position, the app will send the same request to get a backup position. AirLabs has its own privacy policy and terms. If you don't add a key, the app will not contact AirLabs.
 
 The key is stored in your device's Keychain, on that device only. It is not synced through iCloud and is not included in iCloud or device backups that you restore to another device.
 
